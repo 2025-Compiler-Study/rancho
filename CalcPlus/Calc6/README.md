@@ -50,3 +50,7 @@ java -jar /usr/local/lib/antlr-4.13.1-complete.jar -Dlanguage=Python3 -visitor C
 ```
 
 현재 범위는 AST 생성까지다. 함수 실행, `main` 검사, 내장 함수 연결 및 매개변수 개수 검사는 이후 과제에서 다룬다.
+
+## 구현 과제 #2 스켈레톤
+
+`calc6_executor.py`에 `main` 검색과 실행을 위한 메서드가 준비되어 있다. 아직 구현하지 않은 메서드는 `NotImplementedError`를 발생시킨다. `test_calc6_executor.py`에는 `main` 개수 검사, 실행, 반환을 위한 테스트가 있으며, 과제 #2 구현 시 클래스의 `@unittest.skip`을 제거한다. 테스트의 반환값은 `void main`은 `None`, `int main`은 반환한 정수로 정한 예시다. 변수·대입·블록·조건문과 중첩된 `return` 처리도 구현 중 함께 검증해야 한다.
